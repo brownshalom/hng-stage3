@@ -1,0 +1,11 @@
+thresholds:
+  ip_spike_multiplier: 5
+  zscore: 3
+  error_multiplier: 3
+
+windows:
+  short_window_sec: 60
+  baseline_window_sec: 1800
+
+unban:
+  schedule: [600, 1800, 7200]
